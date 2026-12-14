@@ -1,0 +1,81 @@
+{
+  "property": {
+    "name": "Synthetic walk-up, 60k sq ft, built 1925",
+    "type": "Multifamily Housing",
+    "gfa": 60000,
+    "year_built": 1925
+  },
+  "summary": {
+    "water": {
+      "annualized_usage_band_unit": 8513736.0,
+      "per_sqft": 141.896,
+      "invoices": 12,
+      "median_rate_per_band_unit": 0.018529411764705885,
+      "peer_level": "type+size+era",
+      "peer_n": 1535,
+      "peer_p50": 53.936,
+      "peer_p90": 117.491,
+      "peer_percentile": 0.95
+    },
+    "electric": {
+      "annualized_usage_band_unit": 304500.0,
+      "per_sqft": 5.075,
+      "invoices": 12,
+      "median_rate_per_band_unit": 0.3,
+      "peer_level": "type+size+era",
+      "peer_n": 1866,
+      "peer_p50": 3.557,
+      "peer_p90": 6.106,
+      "peer_percentile": 0.809
+    },
+    "gas": {
+      "annualized_usage_band_unit": 3360000.0,
+      "per_sqft": 56.0,
+      "invoices": 11,
+      "median_rate_per_band_unit": 0.0145,
+      "peer_level": "type+size+era",
+      "peer_n": 1870,
+      "peer_p50": 62.312,
+      "peer_p90": 87.933,
+      "peer_percentile": 0.388
+    }
+  },
+  "flags": [
+    {
+      "flag": "DUPLICATE_INVOICE",
+      "utility": "water",
+      "invoice": "W-03b",
+      "matches": "W-03",
+      "dollars_at_risk": 11115.72
+    },
+    {
+      "flag": "USAGE_SPIKE",
+      "utility": "water",
+      "invoice": "W-08",
+      "period": "2025-08",
+      "usage_vs_other_month_median": 2.95,
+      "dollars_above_typical_month": 22078.98
+    },
+    {
+      "flag": "RATE_OUTLIER",
+      "utility": "water",
+      "invoice": "W-11",
+      "period": "2025-11",
+      "implied_rate_vs_median": 1.4,
+      "dollars_vs_median_rate": 4612.61
+    },
+    {
+      "flag": "ABOVE_PEER_P90",
+      "utility": "water",
+      "per_sqft": 141.9,
+      "peer_p90": 117.491,
+      "annual_dollars_above_peer_median": 97790.0
+    },
+    {
+      "flag": "MISSING_MONTHS",
+      "utility": "gas",
+      "months_present": 11,
+      "note": "annualized from the months present"
+    }
+  ]
+}

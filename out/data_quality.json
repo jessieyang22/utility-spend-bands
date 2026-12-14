@@ -1,0 +1,48 @@
+{
+  "2024": {
+    "rows": 39090,
+    "gfa_under_25k_or_missing": 6800,
+    "default_values_yes": 9515,
+    "elec_kwh_sf": {
+      "reported": 30162,
+      "estimated_or_unchecked": 15579,
+      "out_of_bounds": 330,
+      "clean": 11317
+    },
+    "fossil_kbtu_sf": {
+      "reported": 29564,
+      "estimated_or_unchecked": 15229,
+      "out_of_bounds": 221,
+      "clean": 11054
+    },
+    "water_gal_sf": {
+      "reported": 18620,
+      "estimated_or_unchecked": 486,
+      "out_of_bounds": 665,
+      "clean": 13543
+    }
+  },
+  "2025": {
+    "rows": 43016,
+    "gfa_under_25k_or_missing": 9089,
+    "default_values_yes": 11528,
+    "elec_kwh_sf": {
+      "reported": 30543,
+      "estimated_or_unchecked": 10687,
+      "out_of_bounds": 306,
+      "clean": 15250
+    },
+    "fossil_kbtu_sf": {
+      "reported": 30096,
+      "estimated_or_unchecked": 10409,
+      "out_of_bounds": 261,
+      "clean": 14965
+    },
+    "water_gal_sf": {
+      "reported": 15680,
+      "estimated_or_unchecked": 337,
+      "out_of_bounds": 840,
+      "clean": 11039
+    }
+  }
+}

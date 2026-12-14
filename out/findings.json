@@ -1,0 +1,122 @@
+{
+  "dispersion_2025_multifamily": {
+    "elec_kwh_sf": {
+      "n": 10434,
+      "p10": 2.83,
+      "p50": 4.3,
+      "p90": 8.85,
+      "p90_over_p10": 3.12,
+      "median_cell_p90_over_p10": 2.47,
+      "cells": 16
+    },
+    "fossil_kbtu_sf": {
+      "n": 10398,
+      "p10": 11.52,
+      "p50": 59.52,
+      "p90": 94.0,
+      "p90_over_p10": 8.16,
+      "median_cell_p90_over_p10": 5.76,
+      "cells": 16
+    },
+    "water_gal_sf": {
+      "n": 8517,
+      "p10": 22.11,
+      "p50": 50.64,
+      "p90": 119.28,
+      "p90_over_p10": 5.39,
+      "median_cell_p90_over_p10": 4.16,
+      "cells": 16
+    }
+  },
+  "dispersion_2025_office": {
+    "elec_kwh_sf": {
+      "n": 1010,
+      "p10": 4.86,
+      "p50": 9.82,
+      "p90": 15.71,
+      "p90_over_p10": 3.23,
+      "median_cell_p90_over_p10": 3.1,
+      "cells": 8
+    },
+    "fossil_kbtu_sf": {
+      "n": 967,
+      "p10": 6.46,
+      "p50": 24.94,
+      "p90": 52.74,
+      "p90_over_p10": 8.16,
+      "median_cell_p90_over_p10": 6.97,
+      "cells": 8
+    },
+    "water_gal_sf": {
+      "n": 798,
+      "p10": 4.24,
+      "p50": 11.53,
+      "p90": 35.43,
+      "p90_over_p10": 8.36,
+      "median_cell_p90_over_p10": 6.74,
+      "cells": 6
+    }
+  },
+  "persistence_2024_to_2025_multifamily": {
+    "elec_kwh_sf": {
+      "buildings_in_both_years": 4925,
+      "spearman_rank_corr": 0.929,
+      "top_decile_y0": 412,
+      "top_decile_still_top_decile_y1": 0.76,
+      "top_decile_still_above_p75_y1": 0.961,
+      "below_median_y0_jump_to_top_decile_y1": 0.0043
+    },
+    "fossil_kbtu_sf": {
+      "buildings_in_both_years": 4869,
+      "spearman_rank_corr": 0.819,
+      "top_decile_y0": 489,
+      "top_decile_still_top_decile_y1": 0.658,
+      "top_decile_still_above_p75_y1": 0.879,
+      "below_median_y0_jump_to_top_decile_y1": 0.009
+    },
+    "water_gal_sf": {
+      "buildings_in_both_years": 6560,
+      "spearman_rank_corr": 0.926,
+      "top_decile_y0": 619,
+      "top_decile_still_top_decile_y1": 0.8,
+      "top_decile_still_above_p75_y1": 0.964,
+      "below_median_y0_jump_to_top_decile_y1": 0.0012
+    }
+  },
+  "persistence_2024_to_2025_all_types": {
+    "elec_kwh_sf": {
+      "buildings_in_both_years": 7273,
+      "spearman_rank_corr": 0.906,
+      "top_decile_y0": 672,
+      "top_decile_still_top_decile_y1": 0.744,
+      "top_decile_still_above_p75_y1": 0.927,
+      "below_median_y0_jump_to_top_decile_y1": 0.0032
+    },
+    "fossil_kbtu_sf": {
+      "buildings_in_both_years": 7097,
+      "spearman_rank_corr": 0.802,
+      "top_decile_y0": 705,
+      "top_decile_still_top_decile_y1": 0.664,
+      "top_decile_still_above_p75_y1": 0.877,
+      "below_median_y0_jump_to_top_decile_y1": 0.0089
+    },
+    "water_gal_sf": {
+      "buildings_in_both_years": 7657,
+      "spearman_rank_corr": 0.912,
+      "top_decile_y0": 731,
+      "top_decile_still_top_decile_y1": 0.791,
+      "top_decile_still_above_p75_y1": 0.959,
+      "below_median_y0_jump_to_top_decile_y1": 0.0018
+    }
+  },
+  "water_excess_2025_multifamily": {
+    "rate_per_kgal": 18.52,
+    "buildings_scored": 8517,
+    "buildings_above_cell_p90": 857,
+    "median_excess_dollars_per_building": 95810.0,
+    "p25_excess_dollars": 68613.0,
+    "p75_excess_dollars": 150223.0,
+    "total_excess_dollars": 133211428.0,
+    "median_gfa_of_flagged": 54900.0
+  }
+}

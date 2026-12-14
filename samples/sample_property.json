@@ -1,0 +1,299 @@
+{
+ "_note": "SYNTHETIC example. Not a real building or real invoices. Rates are placeholders except water, which uses the NYC DEP FY2027 combined rate.",
+ "property": {
+  "name": "Synthetic walk-up, 60k sq ft, built 1925",
+  "type": "Multifamily Housing",
+  "gfa": 60000,
+  "year_built": 1925
+ },
+ "invoices": [
+  {
+   "id": "W-01",
+   "utility": "water",
+   "period": "2025-01",
+   "usage": 817,
+   "unit": "ccf",
+   "amount": 11323.62
+  },
+  {
+   "id": "E-01",
+   "utility": "electric",
+   "period": "2025-01",
+   "usage": 25000,
+   "unit": "kWh",
+   "amount": 7500.0
+  },
+  {
+   "id": "G-01",
+   "utility": "gas",
+   "period": "2025-01",
+   "usage": 5200,
+   "unit": "therm",
+   "amount": 7540.0
+  },
+  {
+   "id": "W-02",
+   "utility": "water",
+   "period": "2025-02",
+   "usage": 832,
+   "unit": "ccf",
+   "amount": 11531.52
+  },
+  {
+   "id": "E-02",
+   "utility": "electric",
+   "period": "2025-02",
+   "usage": 25000,
+   "unit": "kWh",
+   "amount": 7500.0
+  },
+  {
+   "id": "G-02",
+   "utility": "gas",
+   "period": "2025-02",
+   "usage": 4800,
+   "unit": "therm",
+   "amount": 6960.0
+  },
+  {
+   "id": "W-03",
+   "utility": "water",
+   "period": "2025-03",
+   "usage": 802,
+   "unit": "ccf",
+   "amount": 11115.72
+  },
+  {
+   "id": "E-03",
+   "utility": "electric",
+   "period": "2025-03",
+   "usage": 25000,
+   "unit": "kWh",
+   "amount": 7500.0
+  },
+  {
+   "id": "G-03",
+   "utility": "gas",
+   "period": "2025-03",
+   "usage": 3800,
+   "unit": "therm",
+   "amount": 5510.0
+  },
+  {
+   "id": "W-04",
+   "utility": "water",
+   "period": "2025-04",
+   "usage": 817,
+   "unit": "ccf",
+   "amount": 11323.62
+  },
+  {
+   "id": "E-04",
+   "utility": "electric",
+   "period": "2025-04",
+   "usage": 25000,
+   "unit": "kWh",
+   "amount": 7500.0
+  },
+  {
+   "id": "G-04",
+   "utility": "gas",
+   "period": "2025-04",
+   "usage": 2400,
+   "unit": "therm",
+   "amount": 3480.0
+  },
+  {
+   "id": "W-05",
+   "utility": "water",
+   "period": "2025-05",
+   "usage": 832,
+   "unit": "ccf",
+   "amount": 11531.52
+  },
+  {
+   "id": "E-05",
+   "utility": "electric",
+   "period": "2025-05",
+   "usage": 25000,
+   "unit": "kWh",
+   "amount": 7500.0
+  },
+  {
+   "id": "W-06",
+   "utility": "water",
+   "period": "2025-06",
+   "usage": 802,
+   "unit": "ccf",
+   "amount": 11115.72
+  },
+  {
+   "id": "E-06",
+   "utility": "electric",
+   "period": "2025-06",
+   "usage": 26500,
+   "unit": "kWh",
+   "amount": 7950.0
+  },
+  {
+   "id": "G-06",
+   "utility": "gas",
+   "period": "2025-06",
+   "usage": 900,
+   "unit": "therm",
+   "amount": 1305.0
+  },
+  {
+   "id": "W-07",
+   "utility": "water",
+   "period": "2025-07",
+   "usage": 817,
+   "unit": "ccf",
+   "amount": 11323.62
+  },
+  {
+   "id": "E-07",
+   "utility": "electric",
+   "period": "2025-07",
+   "usage": 26500,
+   "unit": "kWh",
+   "amount": 7950.0
+  },
+  {
+   "id": "G-07",
+   "utility": "gas",
+   "period": "2025-07",
+   "usage": 800,
+   "unit": "therm",
+   "amount": 1160.0
+  },
+  {
+   "id": "W-08",
+   "utility": "water",
+   "period": "2025-08",
+   "usage": 2410,
+   "unit": "ccf",
+   "amount": 33402.6
+  },
+  {
+   "id": "E-08",
+   "utility": "electric",
+   "period": "2025-08",
+   "usage": 26500,
+   "unit": "kWh",
+   "amount": 7950.0
+  },
+  {
+   "id": "G-08",
+   "utility": "gas",
+   "period": "2025-08",
+   "usage": 800,
+   "unit": "therm",
+   "amount": 1160.0
+  },
+  {
+   "id": "W-09",
+   "utility": "water",
+   "period": "2025-09",
+   "usage": 802,
+   "unit": "ccf",
+   "amount": 11115.72
+  },
+  {
+   "id": "E-09",
+   "utility": "electric",
+   "period": "2025-09",
+   "usage": 25000,
+   "unit": "kWh",
+   "amount": 7500.0
+  },
+  {
+   "id": "G-09",
+   "utility": "gas",
+   "period": "2025-09",
+   "usage": 1100,
+   "unit": "therm",
+   "amount": 1595.0
+  },
+  {
+   "id": "W-10",
+   "utility": "water",
+   "period": "2025-10",
+   "usage": 817,
+   "unit": "ccf",
+   "amount": 11323.62
+  },
+  {
+   "id": "E-10",
+   "utility": "electric",
+   "period": "2025-10",
+   "usage": 25000,
+   "unit": "kWh",
+   "amount": 7500.0
+  },
+  {
+   "id": "G-10",
+   "utility": "gas",
+   "period": "2025-10",
+   "usage": 2300,
+   "unit": "therm",
+   "amount": 3335.0
+  },
+  {
+   "id": "W-11",
+   "utility": "water",
+   "period": "2025-11",
+   "usage": 832,
+   "unit": "ccf",
+   "amount": 16144.13
+  },
+  {
+   "id": "E-11",
+   "utility": "electric",
+   "period": "2025-11",
+   "usage": 25000,
+   "unit": "kWh",
+   "amount": 7500.0
+  },
+  {
+   "id": "G-11",
+   "utility": "gas",
+   "period": "2025-11",
+   "usage": 3800,
+   "unit": "therm",
+   "amount": 5510.0
+  },
+  {
+   "id": "W-12",
+   "utility": "water",
+   "period": "2025-12",
+   "usage": 802,
+   "unit": "ccf",
+   "amount": 11115.72
+  },
+  {
+   "id": "E-12",
+   "utility": "electric",
+   "period": "2025-12",
+   "usage": 25000,
+   "unit": "kWh",
+   "amount": 7500.0
+  },
+  {
+   "id": "G-12",
+   "utility": "gas",
+   "period": "2025-12",
+   "usage": 4900,
+   "unit": "therm",
+   "amount": 7105.0
+  },
+  {
+   "id": "W-03b",
+   "utility": "water",
+   "period": "2025-03",
+   "usage": 802,
+   "unit": "ccf",
+   "amount": 11115.72
+  }
+ ]
+}
